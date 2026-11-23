@@ -1,0 +1,7 @@
+requirement,implementation,evidence
+R5-01 responsive live preview,src/main.tsx and style.css,browser walkthrough and app tests
+R5-02 Markdown dialect,src/core.ts,core test renders headings lists tables links code
+R5-03 autosave recovery,src/core.ts and main.tsx,core and app recovery/storage failure tests
+R5-04 import/export,src/main.tsx,app tests and actual browser download/import
+R5-05 shortcuts/accessibility,src/main.tsx and style.css,keyboard test and narrow-screen inspection
+R5-06 safe rendering,src/core.ts,core sanitization tests and unsafe browser input

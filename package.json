@@ -1,0 +1,31 @@
+{
+  "name": "markdown-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 8085",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "start": "vite preview --host 127.0.0.1 --port 8085"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "marked": "18.2.1",
+    "dompurify": "3.5.0"
+  },
+  "devDependencies": {
+    "vite": "8.3.8",
+    "typescript": "7.0.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "vitest": "5.1.1",
+    "jsdom": "31.0.1",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.13"
+  },
+  "engines": {
+    "node": ">=24.15.0 <25 || >=26"
+  }
+}
