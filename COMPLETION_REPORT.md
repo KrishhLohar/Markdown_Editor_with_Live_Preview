@@ -25,3 +25,13 @@ Single browser-local draft, no cloud sync or multi-tab collaboration. Export is 
 ## Final acceptance
 
 Pending owner's independent walkthrough and explicit decision. No license has been selected for owner code; third-party license terms remain applicable. Repository access transfer/revocation is unnecessary while the repository stays owned by the owner's account.
+
+## Publication evidence
+
+Private repository: https://github.com/KrishhLohar/Markdown_Editor_with_Live_Preview
+
+Verified implementation commit: a16fa822ef1f0a2e3af1a80e74309b556e0e6056
+
+Clean Ubuntu/Node 24 CI passed installation, tests, build and audit: https://github.com/KrishhLohar/Markdown_Editor_with_Live_Preview/actions/runs/45162031611
+
+The final handover documentation is committed after this verified implementation; owner acceptance remains pending. A v1.0.0 release identifies the delivered source and reports.
